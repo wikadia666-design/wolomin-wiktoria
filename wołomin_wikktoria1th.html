@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Turystyka i Noclegi Wołomina</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.slideshow-container {
+    position: relative;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 60px 80px; /* zostawiamy miejsce po bokach na GIF-y */
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+.slide {
+    display: none;
+    position: relative;
+    animation: fadein 1s;
+}
+@keyframes fadein {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+.slide h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    animation: zoom 1s;
+}
+@keyframes zoom {
+    from {transform: scale(0.5);}
+    to {transform: scale(1);}
+}
+.slide p {
+    font-size: 20px;
+    color: #34495e;
+    max-width: 700px; /* bezpieczna szerokość dla tekstu */
+    margin: 0 auto;
+    text-align: justify;
+    line-height: 1.6;
+}
+.corner-gif {
+    width: 80px;
+    height: auto;
+    position: absolute;
+}
+.top-left { top: -20px; left: -60px; }
+.top-right { top: -20px; right: -60px; }
+.bottom-left { bottom: -20px; left: -60px; }
+.bottom-right { bottom: -20px; right: -60px; }
+button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#prev { left: 10px; }
+#next { right: 10px; }
+footer {
+    margin: 30px 0;
+    font-size: 16px;
+    color: #555;
+}
+</style>
+</head>
+<body>
+
+<div class="slideshow-container">
+
+<!-- Slajd 1: Wprowadzenie -->
+<div class="slide">
+    <h2>Turystyka Wołomina</h2>
+    <p>W tym pokazie odkryjesz najciekawsze atrakcje turystyczne Wołomina oraz najlepsze noclegi. Zobaczysz różnorodne miejsca, poczujesz klimat miasta i poznasz wszystkie sekrety lokalnych atrakcji.</p>
+    <img class="corner-gif top-left" src="https://media.giphy.com/media/3o6ZtpxSZbQRRnwCKQ/giphy.gif" alt="Kosmita">
+    <img class="corner-gif top-right" src="https://media.giphy.com/media/3o7aCTPPm4OHfRLSH6/giphy.gif" alt="Kosmita">
+</div>
+
+<!-- Slajd 2: Park Nałkowskich -->
+<div class="slide">
+    <h2>Park Nałkowskich</h2>
+    <p>Park w centrum miasta z alejkami spacerowymi, ławkami, placem zabaw dla dzieci i kawiarenką obok. Idealne miejsce na relaks, spacer z rodziną lub spotkanie ze znajomymi.</p>
+    <img class="corner-gif bottom-left" src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" alt="Kosmita śpiący">
+</div>
+
+<!-- Slajd 3: Muzeum Regionalne -->
+<div class="slide">
+    <h2>Muzeum Regionalne</h2>
+    <p>Miejsce dla miłośników historii. Stare dokumenty, fotografie i eksponaty kultury lokalnej. W pobliżu znajdują się małe kawiarenki, gdzie można odpocząć po zwiedzaniu.</p>
+    <img class="corner-gif bottom-right" src="https://media.giphy.com/media/l0HlOvJ7yaacpuSas/giphy.gif" alt="Kosmita">
+</div>
+
+<!-- Slajd 4: Kościół św. Józefa -->
+<div class="slide">
+    <h2>Kościół św. Józefa</h2>
+    <p>Zabytkowy kościół z pięknymi witrażami. Obok znajduje się park i lokalne kawiarenki. Idealne miejsce na spokojny spacer i podziwianie architektury.</p>
+    <img class="corner-gif top-left" src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" alt="Kosmita">
+</div>
+
+<!-- Slajd 5: Jezioro Krawieckie -->
+<div class="slide">
+    <h2>Jezioro Krawieckie</h2>
+    <p>Piękne miejsce do wędkowania, spacerów i relaksu. Obok ścieżki rowerowe, ławki i mały plac zabaw dla dzieci. Idealne na weekendowy odpoczynek.</p>
+    <img class="corner-gif top-right" src="https://media.giphy.com/media/3oKIPwoeGErMmaI43C/giphy.gif" alt="Kosmita">
+</div>
+
+<!-- Slajd 6: Rynek Wołomina -->
+<div class="slide">
+    <h2>Rynek Wołomina</h2>
+    <p>Centrum życia miasta. Sklepy, kawiarnie, lokalne stragany, wydarzenia kulturalne. Obok małe place dla dzieci i miejsca spotkań mieszkańców.</p>
+    <img class="corner-gif bottom-left" src="https://media.giphy.com/media/3o6ZsWW4V1bJ1YvU3e/giphy.gif" alt="Kosmita">
+</div>
+
+<!-- Slajd 7: Stadion Wołomin -->
+<div class="slide">
+    <h2>Stadion Wołomin</h2>
+    <p>Sportowe wydarzenia, boiska i rekreacja. W pobliżu siłownia na świeżym powietrzu oraz mini boiska dla dzieci i młodzieży.</p>
+    <img class="corner-gif bottom-right" src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" alt="Kosmita">
+</div>
+
+<!-- Slajd 8: Noclegi -->
+<div class="slide">
+    <h2>Noclegi w Wołominie</h2>
+    <p>Hotele, apartamenty i pensjonaty – komfort i wygoda w centrum miasta. Blisko atrakcji turystycznych, parków i restauracji. Idealne na weekendowy wypad lub dłuższy pobyt.</p>
+    <img class="corner-gif top-left" src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" alt="Śpiący kosmita">
+    <img class="corner-gif top-right" src="https://media.giphy.com/media/l0HlOvJ7yaacpuSas/giphy.gif" alt="Kosmita">
+</div>
+
+<!-- Slajdy 9-18 -->
+<div class="slide">
+    <h2>Hotel Wołomin</h2>
+    <p>Komfortowe pokoje, nowoczesne wyposażenie, blisko centrum miasta. W okolicy restauracje i małe parki.</p>
+</div>
+
+<div class="slide">
+    <h2>Apartamenty Wołomin</h2>
+    <p>Przytulne apartamenty dla rodzin i turystów, w pobliżu parki i sklepy. Idealne na dłuższy pobyt.</p>
+</div>
+
+<div class="slide">
+    <h2>Ulice historyczne</h2>
+    <p>Spacer po starych ulicach Wołomina, podziwianie zabytkowych kamienic i lokalnych skwerów.</p>
+</div>
+
+<div class="slide">
+    <h2>Galerie sztuki</h2>
+    <p>Lokale galerie sztuki i wystawy twórców lokalnych. Obok małe kawiarenki i sklepy z rękodziełem.</p>
+</div>
+
+<div class="slide">
+    <h2>Parki i place zabaw</h2>
+    <p>Miejsca dla dzieci i rodzin, z huśtawkami, zjeżdżalniami i alejkami spacerowymi.</p>
+</div>
+
+<div class="slide">
+    <h2>Sport i rekreacja</h2>
+    <p>Ścieżki rowerowe, boiska i siłownie na świeżym powietrzu. Możliwość aktywnego spędzenia czasu w mieście.</p>
+</div>
+
+<div class="slide">
+    <h2>Restauracje i kawiarnie</h2>
+    <p>Lokale serwujące lokalne specjały, kawiarnie z pyszną kawą i ciastami oraz restauracje z kuchnią polską i międzynarodową.</p>
+</div>
+
+<div class="slide">
+    <h2>Festiwale i wydarzenia</h2>
+    <p>Wołomin żyje kulturą – festiwale, koncerty i wydarzenia dla dzieci i dorosłych. Sprawdź kalendarz imprez w mieście.</p>
+</div>
+
+<div class="slide">
+    <h2>Podsumowanie</h2>
+    <p>Turystyka i noclegi w Wołominie – idealne połączenie zwiedzania, rekreacji i komfortowego pobytu!</p>
+</div>
+
+</div>
+
+<button id="prev">&#10094;</button>
+<button id="next">&#10095;</button>
+
+<footer>Autor: Wiktoria Kosmal 1th</footer>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll('.slide');
+
+function showSlide(i) {
+    slides.forEach(slide => slide.style.display = 'none');
+    slides[i].style.display = 'block';
+}
+
+document.getElementById('prev').onclick = () => {
+    index = (index - 1 + slides.length) % slides.length;
+    showSlide(index);
+};
+
+document.getElementById('next').onclick = () => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+};
+
+showSlide(index);
+</script>
+
+</body>
+</html>
